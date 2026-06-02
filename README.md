@@ -36,8 +36,4 @@ O projeto foi desenvolvido para funcionar em:
 
 Este projeto foi criado para praticar desenvolvimento front-end e demonstrar a criação de landing pages profissionais para negócios locais.
 
-
-
-Carlos Arthur
-
 GitHub: https://github.com/SEU-USUARIO
